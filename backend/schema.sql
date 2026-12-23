@@ -1,0 +1,1 @@
+-- Database tables: articles, chunks and their embeddings.
